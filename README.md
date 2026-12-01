@@ -1,3 +1,3 @@
 # test-badge
 
-Automated PR progress: 99/1024
+Automated PR progress: 100/1024
